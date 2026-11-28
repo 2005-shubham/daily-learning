@@ -114,5 +114,6 @@
     "JWT",
     "REST API",
     "Redis",
-    "SQL"
+    "SQL",
+    "Kubernetes"
 ]

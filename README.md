@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**SQL**
+**Kubernetes**
 
 Latest Note:
 
-- [2026-11-27.md](notes/2026-11-27.md)
+- [2026-11-28.md](notes/2026-11-28.md)
 
-**Total Notes Generated:** 116
+**Total Notes Generated:** 117
 
 ---
 
