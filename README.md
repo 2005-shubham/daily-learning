@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Kubernetes**
+**DevOps**
 
 Latest Note:
 
-- [2026-11-28.md](notes/2026-11-28.md)
+- [2026-11-29.md](notes/2026-11-29.md)
 
-**Total Notes Generated:** 117
+**Total Notes Generated:** 118
 
 ---
 
