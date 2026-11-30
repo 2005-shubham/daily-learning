@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**DevOps**
+**Authentication**
 
 Latest Note:
 
-- [2026-11-29.md](notes/2026-11-29.md)
+- [2026-11-30.md](notes/2026-11-30.md)
 
-**Total Notes Generated:** 118
+**Total Notes Generated:** 119
 
 ---
 
