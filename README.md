@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Authentication**
+**Git**
 
 Latest Note:
 
-- [2026-11-30.md](notes/2026-11-30.md)
+- [2026-12-01.md](notes/2026-12-01.md)
 
-**Total Notes Generated:** 119
+**Total Notes Generated:** 120
 
 ---
 
