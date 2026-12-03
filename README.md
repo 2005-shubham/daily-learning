@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Git**
+**AWS**
 
 Latest Note:
 
-- [2026-12-01.md](notes/2026-12-01.md)
+- [2026-12-03.md](notes/2026-12-03.md)
 
-**Total Notes Generated:** 120
+**Total Notes Generated:** 121
 
 ---
 
