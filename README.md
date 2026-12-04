@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**AWS**
+**MongoDB**
 
 Latest Note:
 
-- [2026-12-03.md](notes/2026-12-03.md)
+- [2026-12-04.md](notes/2026-12-04.md)
 
-**Total Notes Generated:** 121
+**Total Notes Generated:** 122
 
 ---
 
