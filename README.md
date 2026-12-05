@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**MongoDB**
+**React**
 
 Latest Note:
 
-- [2026-12-04.md](notes/2026-12-04.md)
+- [2026-12-05.md](notes/2026-12-05.md)
 
-**Total Notes Generated:** 122
+**Total Notes Generated:** 123
 
 ---
 
