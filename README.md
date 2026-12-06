@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**React**
+**Algorithms**
 
 Latest Note:
 
-- [2026-12-05.md](notes/2026-12-05.md)
+- [2026-12-06.md](notes/2026-12-06.md)
 
-**Total Notes Generated:** 123
+**Total Notes Generated:** 124
 
 ---
 
