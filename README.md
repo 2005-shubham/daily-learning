@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**System Design**
+**C++**
 
 Latest Note:
 
-- [2026-12-10.md](notes/2026-12-10.md)
+- [2026-12-11.md](notes/2026-12-11.md)
 
-**Total Notes Generated:** 128
+**Total Notes Generated:** 129
 
 ---
 
