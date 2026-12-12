@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**C++**
+**Data Structures**
 
 Latest Note:
 
-- [2026-12-11.md](notes/2026-12-11.md)
+- [2026-12-12.md](notes/2026-12-12.md)
 
-**Total Notes Generated:** 129
+**Total Notes Generated:** 130
 
 ---
 
