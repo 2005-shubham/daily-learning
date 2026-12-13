@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Data Structures**
+**Linux**
 
 Latest Note:
 
-- [2026-12-12.md](notes/2026-12-12.md)
+- [2026-12-13.md](notes/2026-12-13.md)
 
-**Total Notes Generated:** 130
+**Total Notes Generated:** 131
 
 ---
 
