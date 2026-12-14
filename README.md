@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Linux**
+**SQL**
 
 Latest Note:
 
-- [2026-12-13.md](notes/2026-12-13.md)
+- [2026-12-14.md](notes/2026-12-14.md)
 
-**Total Notes Generated:** 131
+**Total Notes Generated:** 132
 
 ---
 
