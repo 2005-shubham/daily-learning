@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Terraform**
+**Kubernetes**
 
 Latest Note:
 
-- [2026-12-15.md](notes/2026-12-15.md)
+- [2026-12-16.md](notes/2026-12-16.md)
 
-**Total Notes Generated:** 133
+**Total Notes Generated:** 134
 
 ---
 
