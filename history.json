@@ -133,5 +133,6 @@
     "SQL",
     "Terraform",
     "Kubernetes",
-    "Redis"
+    "Redis",
+    "Git"
 ]
