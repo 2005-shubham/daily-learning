@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Git**
+**Java**
 
 Latest Note:
 
-- [2026-12-18.md](notes/2026-12-18.md)
+- [2026-12-19.md](notes/2026-12-19.md)
 
-**Total Notes Generated:** 136
+**Total Notes Generated:** 137
 
 ---
 
