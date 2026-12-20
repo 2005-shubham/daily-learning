@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Java**
+**AWS**
 
 Latest Note:
 
-- [2026-12-19.md](notes/2026-12-19.md)
+- [2026-12-20.md](notes/2026-12-20.md)
 
-**Total Notes Generated:** 137
+**Total Notes Generated:** 138
 
 ---
 
