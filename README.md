@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**MongoDB**
+**REST API**
 
 Latest Note:
 
-- [2026-12-21.md](notes/2026-12-21.md)
+- [2026-12-22.md](notes/2026-12-22.md)
 
-**Total Notes Generated:** 139
+**Total Notes Generated:** 140
 
 ---
 
