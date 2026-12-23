@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**REST API**
+**Docker**
 
 Latest Note:
 
-- [2026-12-22.md](notes/2026-12-22.md)
+- [2026-12-23.md](notes/2026-12-23.md)
 
-**Total Notes Generated:** 140
+**Total Notes Generated:** 141
 
 ---
 
