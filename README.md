@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Express**
+**Algorithms**
 
 Latest Note:
 
-- [2026-12-25.md](notes/2026-12-25.md)
+- [2026-12-26.md](notes/2026-12-26.md)
 
-**Total Notes Generated:** 143
+**Total Notes Generated:** 144
 
 ---
 
