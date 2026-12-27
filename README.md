@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**Algorithms**
+**Node.js**
 
 Latest Note:
 
-- [2026-12-26.md](notes/2026-12-26.md)
+- [2026-12-27.md](notes/2026-12-27.md)
 
-**Total Notes Generated:** 144
+**Total Notes Generated:** 145
 
 ---
 
