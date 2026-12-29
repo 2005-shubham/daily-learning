@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**GitHub**
+**C++**
 
 Latest Note:
 
-- [2026-12-28.md](notes/2026-12-28.md)
+- [2026-12-29.md](notes/2026-12-29.md)
 
-**Total Notes Generated:** 146
+**Total Notes Generated:** 147
 
 ---
 
