@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**C++**
+**Authentication**
 
 Latest Note:
 
-- [2026-12-29.md](notes/2026-12-29.md)
+- [2026-12-30.md](notes/2026-12-30.md)
 
-**Total Notes Generated:** 147
+**Total Notes Generated:** 148
 
 ---
 
