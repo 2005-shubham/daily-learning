@@ -4,13 +4,13 @@
 
 ## Today's Topic
 
-**React**
+**Data Structures**
 
 Latest Note:
 
-- [2027-01-01.md](notes/2027-01-01.md)
+- [2027-01-02.md](notes/2027-01-02.md)
 
-**Total Notes Generated:** 150
+**Total Notes Generated:** 151
 
 ---
 
